@@ -2,7 +2,7 @@
 
 A 3-minute animated retelling of Daniel chapter 7, the four beasts (Babylon, Persia and Media, Greece, Rome) and the coming of the King Moshiach. I directed it and built it end to end with AI tools, running everything locally where I could.
 
-**Watch it:** [Download the video from the Releases page](../../releases/latest)
+**Watch it:** [Download the video (release v1, 175 MB MP4)](https://github.com/123Meir770/daniel-7-four-beasts/releases/tag/v1)
 
 ![The lion of Babylon](stills/c03_lion.jpg)
 
