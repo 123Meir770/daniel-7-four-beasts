@@ -1,0 +1,7 @@
+.venv/
+*.mp4
+*.wav
+seg/
+clips/
+audio/
+voice/
